@@ -1,0 +1,6 @@
+{
+  "name": "UK Driving Retest Coach (1987 to 2026)",
+  "description": "Interactive DVSA theory, hazard perception, Show Me Tell Me, and practical driving retest coach tailored for experienced UK drivers licensed in 1987.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
